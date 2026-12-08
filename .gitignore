@@ -1,0 +1,20 @@
+# __pycache__ and Python artifacts
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Large raw archive (extracted markdown files are kept under data/raw/md/)
+data/raw/laws.zip
+
+# Secrets & env files
+.env
+*.key
+*.pem
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Personal resume & contact info (keep local only)
+docs/portfolio_and_resume_guide.md

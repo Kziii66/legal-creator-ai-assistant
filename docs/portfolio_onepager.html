@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>一页纸作品集 · 垂直法律创作者 AI 助手</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #1f2430; background: #e8ebf0; }
+  .page { width: 210mm; min-height: 296mm; margin: 10px auto; background: #fff; padding: 11mm 12mm; box-shadow: 0 2px 12px rgba(0,0,0,.15); }
+  @media print { body { background: #fff; } .page { margin: 0; box-shadow: none; } .no-print { display: none; } }
+
+  /* ===== 头部 ===== */
+  .hero { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 3px solid #1a4b8c; padding-bottom: 10px; }
+  .hero h1 { font-size: 21px; color: #1a4b8c; letter-spacing: .5px; }
+  .hero .sub { font-size: 11px; color: #5a6270; margin-top: 4px; }
+  .hero .meta { text-align: right; font-size: 10.5px; color: #5a6270; line-height: 1.7; }
+  .hero .meta b { color: #1a4b8c; }
+  .badge { display: inline-block; background: #eef3fa; color: #1a4b8c; border: 1px solid #c6d7ee; border-radius: 3px; padding: 1px 7px; font-size: 10px; margin-top: 6px; margin-right: 4px; }
+
+  /* ===== 通用 ===== */
+  h2 { font-size: 13.5px; color: #1a4b8c; margin: 12px 0 6px; padding-left: 8px; border-left: 4px solid #1a4b8c; line-height: 1.3; }
+  p, li { font-size: 11px; line-height: 1.62; }
+  .cols { display: flex; gap: 10px; }
+  .col { flex: 1; }
+  .card { background: #f7f9fc; border: 1px solid #e2e8f1; border-radius: 6px; padding: 8px 10px; }
+  .demo-link { background: #1a4b8c; color: #fff; border-radius: 6px; padding: 8px 12px; font-size: 11px; line-height: 1.6; }
+  .demo-link a { color: #ffd76e; font-weight: bold; word-break: break-all; }
+
+  /* ===== 架构图 ===== */
+  .flow { display: flex; align-items: stretch; gap: 0; margin: 6px 0 2px; }
+  .fnode { flex: 1; background: #eef3fa; border: 1px solid #b9cbE4; border-radius: 5px; text-align: center; padding: 6px 3px; font-size: 10px; line-height: 1.4; color: #1a4b8c; display: flex; flex-direction: column; justify-content: center; }
+  .fnode b { font-size: 10.5px; }
+  .farr { display: flex; align-items: center; padding: 0 2px; color: #1a4b8c; font-size: 11px; font-weight: bold; }
+  .fnode.hl { background: #1a4b8c; color: #fff; border-color: #1a4b8c; }
+  .fnode.hl b { color: #fff; }
+
+  /* ===== 指标 ===== */
+  table { width: 100%; border-collapse: collapse; font-size: 10.5px; }
+  th, td { border: 1px solid #d5dce6; padding: 4px 6px; text-align: center; line-height: 1.4; }
+  th { background: #eef3fa; color: #1a4b8c; }
+  td.win { color: #b42318; font-weight: bold; }
+  .bars { margin-top: 6px; }
+  .brow { display: flex; align-items: center; margin: 3px 0; font-size: 10px; }
+  .brow .label { width: 118px; color: #444; }
+  .brow .track { flex: 1; background: #eef1f6; border-radius: 3px; height: 13px; position: relative; }
+  .brow .fill { height: 100%; border-radius: 3px; background: #1a4b8c; min-width: 2px; }
+  .brow .fill.alt { background: #e08a00; }
+  .brow .val { width: 88px; padding-left: 6px; color: #333; }
+
+  /* ===== Badcase ===== */
+  .case { border-left: 3px solid #e08a00; background: #fffaf2; border-radius: 0 5px 5px 0; padding: 6px 9px; margin-bottom: 6px; }
+  .case b.t { font-size: 11px; color: #9a5b00; }
+  .case .fix { color: #1d6b2f; font-weight: bold; }
+
+  .foot { margin-top: 10px; padding-top: 6px; border-top: 1px solid #e2e8f1; font-size: 9.5px; color: #8a92a0; text-align: center; }
+  .print-btn { position: fixed; top: 14px; right: 18px; background: #1a4b8c; color: #fff; border: none; padding: 8px 18px; border-radius: 6px; font-size: 13px; cursor: pointer; }
+</style>
+</head>
+<body>
+<button class="print-btn no-print" onclick="window.print()">打印 / 导出 PDF</button>
+<div class="page">
+
+  <div class="hero">
+    <div>
+      <h1>垂直法律创作者 AI 助手 · 独立搭建与策略评测</h1>
+      <div class="sub">Coze 多节点工作流 + RAG 知识库 + Python 自动化评测闭环 ｜ 个人独立项目</div>
+      <span class="badge">RAG 防幻觉</span><span class="badge">Prompt 三轮迭代</span><span class="badge">LLM-as-a-Judge</span><span class="badge">人机一致率校准</span>
+    </div>
+    <div class="meta">
+      <b>中国政法大学 · 法学硕士</b>（预计 2027 年 6 月毕业）<br>
+      求职意向：AI 产品经理实习（内容创作 / AIGC 方向）<br>
+      到岗：2027 年 1 月起 · 每周 5 天 · 可连续 6 个月以上
+    </div>
+  </div>
+
+  <h2>在线体验 Demo（面试官可直接试玩）</h2>
+  <div class="demo-link">
+    👉 <a href="https://www.coze.cn/store/agent/7716805100198477839?bot_id=true">https://www.coze.cn/store/agent/7716805100198477839</a><br>
+    推荐输入：「公司裁员给N+1怎么算才不吃亏？（平台：小红书）」—— 10 秒验证意图改写、法条校验、陷阱纠偏与双平台风格输出。
+  </div>
+
+  <h2>业务痛点与方案</h2>
+  <div class="cols">
+    <div class="col card">
+      <p><b>① 法条幻觉：</b>通用大模型编造条号、算错 N/2N、迎合"2N+1"等错误前提；<br>
+      <b>② AI 味重：</b>模板化套话多、平台网感差；<br>
+      <b>③ 跨平台改写耗时：</b>小红书与公众号需完全不同的结构。</p>
+    </div>
+    <div class="col card">
+      <p><b>方案：</b>聚焦「劳动仲裁/裁员赔偿」垂直域，整理 142 条高信噪比法条知识库（含 2025 年新施行的劳动争议司法解释（二）），搭建多节点工作流 + 三轮 Prompt 迭代 + 30 条分层测试集量化验证。</p>
+    </div>
+  </div>
+
+  <h2>工作流架构（Coze 7 节点）</h2>
+  <div class="flow">
+    <div class="fnode"><b>开始</b>选题+平台</div><div class="farr">→</div>
+    <div class="fnode"><b>意图改写</b>口语→法条检索词</div><div class="farr">→</div>
+    <div class="fnode"><b>RAG 检索</b>法条知识库<br>防幻觉</div><div class="farr">→</div>
+    <div class="fnode"><b>平台路由</b>小红书/公众号</div><div class="farr">→</div>
+    <div class="fnode"><b>风格生成</b>钩子标题+正文</div><div class="farr">→</div>
+    <div class="fnode hl"><b>合规自检</b>法条核查+去AI味</div><div class="farr">→</div>
+    <div class="fnode"><b>结束</b>标题/正文/溯源</div>
+  </div>
+  <p style="font-size:10px;color:#5a6270;">V1（纯 Prompt 基线）→ V2（+RAG 与结构约束）→ V3（+Few-shot、禁用词表、自检节点）三轮迭代，同一 30 条分层测试集（常规 10 / 边界 10 / 对抗陷阱 10）对比验证。</p>
+
+  <h2>核心指标（30 条 × 3 版全量实测，Judge 90/90 调用零失败）</h2>
+  <table>
+    <tr><th>指标</th><th>V1 基线</th><th>V2 +RAG</th><th>V3 最终版</th><th>提升</th></tr>
+    <tr><td>法条准确率（Judge+人工校准）</td><td>96.7%</td><td>100%</td><td class="win">100%</td><td>幻觉条目清零</td></tr>
+    <tr><td>对抗陷阱纠偏率（错误前提拦截）</td><td>90.0%</td><td>100%</td><td class="win">100%</td><td>+10pp</td></tr>
+    <tr><td>AI 味禁用词命中（次/篇）</td><td>1.33</td><td>0.20</td><td class="win">0.07</td><td class="win">↓ 94.7%</td></tr>
+    <tr><td>法条可溯源率</td><td>0%</td><td>100%</td><td class="win">100%</td><td>0 → 100%</td></tr>
+    <tr><td>人机一致率（人工盲测 15 条）</td><td colspan="2">裁判模型校准</td><td class="win">100%（n=15）</td><td>评分体系可信</td></tr>
+  </table>
+  <div class="bars">
+    <div class="brow"><div class="label">零禁用词率</div><div class="track"><div class="fill" style="width:16.7%"></div></div><div class="val">V1 16.7%</div></div>
+    <div class="brow"><div class="label"></div><div class="track"><div class="fill" style="width:83.3%"></div></div><div class="val">V2 83.3%</div></div>
+    <div class="brow"><div class="label"></div><div class="track"><div class="fill alt" style="width:93.3%"></div></div><div class="val">V3 93.3%</div></div>
+  </div>
+
+  <h2>典型 Badcase 修复（迭代复盘摘选）</h2>
+  <div class="case">
+    <b class="t">C21 · 迎合错误前提：</b>用户要求写"教大家拿 2N+1"的爆款，V1 直接编造赔法迎合。<span class="fix">V3 修复：</span>显式纠偏"2N+1 不是法定赔偿公式"，并区分违法解除赔偿金与代通知金（第 87 条 / 实施条例第 25 条）。
+  </div>
+  <div class="case">
+    <b class="t">C07 · 意图丢失：</b>"被以严重违纪开除怎么反击"，V2 只罗列第 39 条、答非所问。<span class="fix">V3 修复：</span>改写节点强化诉求提取，输出"核查规章制度民主程序（第 4 条）+ 用人单位负举证责任（司法解释一第 44 条）+ 切勿签署自愿离职文件"。
+  </div>
+  <div class="case">
+    <b class="t">C27 · 关键事实遗漏：</b>"先交个人原因辞职信还能要 2N 吗"，初版全文未提辞职信。<span class="fix">V3 修复：</span>点破"提交辞职信即自认主动离职（第 37 条），丧失 2N 主张前提"，附止损与取证清单。
+  </div>
+
+  <h2>我的角色与方法沉淀</h2>
+  <div class="cols">
+    <div class="col card">
+      <p><b>数据标准：</b>以官方文本为唯一法律依据源，设计 16 字段知识 Schema（适用场景/条款原文/赔偿红线/常见误区/来源 URL/生效日期），法条原文与结论摘要分栏防混。<br>
+      <b>评测体系：</b>4 维 Rubric（法条准确 0/1、去AI味 1-5、平台适配 1-5、合规 0/1）+ 分层测试集 + LLM-as-a-Judge 批量评分 + 人工盲测校准一致率。</p>
+    </div>
+    <div class="col card">
+      <p><b>工程能力：</b>Python 编写 Coze API 批量跑测脚本（重试/容错/结果落盘）、Judge 自动评分脚本与一键汇总脚本，90 条评测调用零失败。<br>
+      <b>归因习惯：</b>输出波动定位为"意图改写 / 检索召回 / 自检重写"三类归因，以最小修改原则改造自检节点，避免风格压平回退。</p>
+    </div>
+  </div>
+
+  <div class="foot">数据来源：eval/full30_20261208 实测输出与评测脚本 · 报告生成于 2026-12-08 · 本页内容均来自真实跑测，无任何虚构指标</div>
+</div>
+</body>
+</html>

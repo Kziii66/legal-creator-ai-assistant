@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>简历 · AI 产品经理实习（内容创作/AIGC 方向）</title>
+<style>
+  @page { size: A4; margin: 0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #22262e; background: #e8ebf0; }
+  .page { width: 210mm; min-height: 296mm; margin: 10px auto; background: #fff; padding: 12mm 14mm; box-shadow: 0 2px 12px rgba(0,0,0,.15); }
+  @media print { body { background: #fff; } .page { margin: 0; box-shadow: none; } .no-print { display: none; } }
+  .print-btn { position: fixed; top: 14px; right: 18px; background: #1a4b8c; color: #fff; border: none; padding: 8px 18px; border-radius: 6px; font-size: 13px; cursor: pointer; }
+
+  .head { display: flex; justify-content: space-between; border-bottom: 2.5px solid #1a4b8c; padding-bottom: 8px; }
+  .head h1 { font-size: 22px; letter-spacing: 2px; }
+  .head .intent { font-size: 12px; color: #1a4b8c; margin-top: 3px; font-weight: bold; }
+  .head .contact { text-align: right; font-size: 11px; color: #444; line-height: 1.75; }
+  .ph { color: #b42318; background: #fdf0ef; border-bottom: 1px dashed #b42318; padding: 0 3px; border-radius: 2px; }
+
+  h2 { font-size: 13.5px; color: #1a4b8c; margin: 11px 0 5px; padding-left: 8px; border-left: 4px solid #1a4b8c; line-height: 1.3; }
+  .row { display: flex; justify-content: space-between; font-size: 11.5px; font-weight: bold; }
+  .row .r { font-weight: normal; color: #666; font-size: 10.5px; }
+  p, li { font-size: 11px; line-height: 1.66; }
+  ul { padding-left: 16px; }
+  li { margin: 2px 0; }
+  .sub { font-size: 10.5px; color: #555; margin: 1px 0 3px; }
+  .tag { display: inline-block; background: #eef3fa; border: 1px solid #c6d7ee; color: #1a4b8c; border-radius: 3px; padding: 0 7px; font-size: 10px; margin: 1px 3px 1px 0; }
+  .metric { color: #b42318; font-weight: bold; }
+  .todo { background: #fffbf0; border: 1px dashed #d9a300; border-radius: 4px; padding: 5px 9px; font-size: 10.5px; color: #8a6d00; margin-top: 4px; }
+  .proj { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<button class="print-btn no-print" onclick="window.print()">打印 / 导出 PDF</button>
+<div class="page">
+
+  <div class="head">
+    <div>
+      <h1><span class="ph">【姓名待填】</span></h1>
+      <div class="intent">求职意向：AI 产品经理实习 · 内容创作 / AIGC 方向（对标百度百家号「内容创作者 AI 助手」JD）</div>
+    </div>
+    <div class="contact">
+      电话：<span class="ph">【待填】</span> ｜ 邮箱：<span class="ph">【待填】</span><br>
+      中国政法大学 · 法学硕士（预计 2027 年 6 月毕业）<br>
+      到岗：2027 年 1 月起 · 每周 5 天 · 可连续实习 6 个月以上
+    </div>
+  </div>
+
+  <h2>教育背景</h2>
+  <div class="row"><span>中国政法大学 · 法学硕士</span><span class="r">2024.09 – 2027.06（预计）</span></div>
+  <div class="sub"><span class="ph">【本科院校 · 专业 · 年份待填；GPA/排名/荣誉如有可补一行】</span></div>
+
+  <h2>核心项目：垂直法律创作者 AI 助手（独立搭建与策略评测）</h2>
+  <div class="sub">个人独立项目 · 2026.12 ｜ <span class="tag">Coze 多节点工作流</span><span class="tag">RAG</span><span class="tag">Prompt 迭代</span><span class="tag">LLM-as-a-Judge</span><span class="tag">Python 自动化评测</span></div>
+  <div class="proj">
+    <ul>
+      <li><b>项目背景：</b>针对法律科普创作者面临的"法条幻觉高、AI 味重、跨平台改写耗时"三大痛点，基于 Coze 独立设计并落地"劳动仲裁/裁员赔偿"垂直内容创作 Agent，已发布可在线试玩 Demo。</li>
+      <li><b>数据标准制定：</b>以官方文本为唯一依据源，整理 <span class="metric">142 条</span>结构化法条知识库（含 2025 年新施行的最高法劳动争议司法解释（二）），设计 16 字段知识 Schema，法条原文与结论摘要分栏存储以拦截幻觉。</li>
+      <li><b>工作流与策略设计：</b>搭建"意图改写 → RAG 法条校验 → 双平台风格路由 → 风格生成 → 合规自检"多节点工作流；完成 <span class="metric">V1→V2→V3 三轮 Prompt 迭代</span>（引入 Few-shot 爆款拆解、去 AI 味禁用词表、最小修改原则自检机制）。</li>
+      <li><b>评测闭环：</b>制定 4 维量化 Rubric 与 30 条分层测试集（常规/复杂边界/对抗陷阱）；基于 Python 编写 Coze API 批量跑测、LLM-as-a-Judge 自动评分与一键汇总脚本，<span class="metric">90 条评测调用零失败</span>；人工盲测抽检 15 条完成人机一致率校准（<span class="metric">100%，n=15</span>）。</li>
+      <li><b>量化结果：</b>法条准确率 <span class="metric">96.7% → 100%</span>（幻觉条目清零）；对抗陷阱纠偏率 <span class="metric">90% → 100%</span>；去 AI 味禁用词命中 <span class="metric">1.33 → 0.07 次/篇（↓94.7%）</span>；法条可溯源率 <span class="metric">0% → 100%</span>。</li>
+      <li><b>在线 Demo：</b>coze.cn/store/agent/7716805100198477839（面试官可直接试玩）</li>
+    </ul>
+  </div>
+
+  <h2>实习 / 项目经历</h2>
+  <div class="row"><span><span class="ph">【经历名称待填 · 如 AI-LQE 批量评测项目】</span></span><span class="r">【起止时间】</span></div>
+  <div class="todo">待补充：建议按"背景 → 你的动作（样本量/标注标准/一致率）→ 量化结果"结构写 3 条 bullet，与上面核心项目的评测话术风格保持一致。</div>
+  <div class="row" style="margin-top:6px;"><span><span class="ph">【第二段经历待填 · 内容/平台相关优先】</span></span><span class="r">【起止时间】</span></div>
+  <div class="todo">待补充：如有公众号/百家号/小红书内容运营或新媒体经历，突出选题-数据-迭代闭环。</div>
+
+  <h2>技能与认证</h2>
+  <ul>
+    <li><b>AI 产品：</b>Prompt 工程（角色/约束/Few-shot/自检链路）、RAG 知识库构建与切片策略、多节点 Agent 工作流设计、LLM-as-a-Judge 评测体系、Badcase 归因复盘；</li>
+    <li><b>技术工具：</b>Python（数据处理 / API 批量调用 / 评测脚本，<span class="ph">【课程分数 94，按实际保留】</span>）、Excel、飞书多维表格、Coze（扣子）；</li>
+    <li><b>领域知识：</b>系统掌握劳动法体系（劳动合同法/实施条例/司法解释/仲裁实务），可独立完成法律内容的事实核查与合规审校。</li>
+  </ul>
+
+  <h2>自我评价</h2>
+  <p>法律专业背景 × AI 产品方法论的复合型候选人：既能以法律人视角守住内容准确性与合规底线，又能用产品经理的评测闭环（定标 → 自动化回归 → 抽检校准 → 归因迭代）驱动策略优化；习惯用真实数据说话，所有简历指标均来自 30 条 × 3 版全量实测，无虚构。</p>
+
+</div>
+</body>
+</html>
